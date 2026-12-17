@@ -3,7 +3,7 @@ CRP 5560 Final Project
 MARGINAL LAND MODEL - README
 Bryce Bearson (bearson@iastate.edu)
 CRP 5560 Final Project, December 2026
-CYBOX https://iastate.box.com/s/dsayrrzum7qqtl76xvx5hw24qg25ttj4
+CYBOX https://iastate.box.com/s/qtaig8n4kdhgmgprthuozxundvl44eac
 
 
 PURPOSE
